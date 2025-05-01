@@ -1,0 +1,1 @@
+https://hadyang.github.io/interview/docs/architecture/design/tinyURL/
